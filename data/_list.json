@@ -2,6 +2,7 @@
     "ywbc",
     "INTERLOCK",
     "WOBBLINGMACHINE",
+    "TPM",
     "Doppler",
     "CrystalCrusher",
     "BEELINE",
@@ -47,6 +48,5 @@
     "REM",
     "ArcaneSixteen",
     "Hyperglen",
-    "StarPower",
-    "AAP"
+    "StarPower"
 ]
