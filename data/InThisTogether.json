@@ -24,6 +24,18 @@
             "link": "https://www.youtube.com/watch?v=SRMG5V3NwOI",
             "percent": 100,
             "hz": 480
+        },
+        {
+            "user": "Draconyx",
+            "link": "https://www.youtube.com/watch?v=fDQ6XjqD8Kg",
+            "percent": 100,
+            "hz": 240
+        },
+        {
+            "user": "FireXY",
+            "link": "https://www.youtube.com/watch?v=fDQ6XjqD8Kg",
+            "percent": 100,
+            "hz": 240
         }
     ]
 }
