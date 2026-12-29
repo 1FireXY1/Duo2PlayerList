@@ -31,6 +31,19 @@
             "link": "https://www.youtube.com/watch?v=5qGzq5UXcrs",
             "percent": 100,
             "hz": 480
-        }
+        },
+        {
+            "user": "Gobou",
+            "link": "https://www.youtube.com/watch?v=7W5mlrzQqbQ",
+            "percent": 100,
+            "hz": 240
+        },
+        {
+            "user": "MCreeperWL",
+            "link": "https://www.youtube.com/watch?v=7W5mlrzQqbQ",
+            "percent": 100,
+            "hz": 240
+        },
+                
     ]
 }
