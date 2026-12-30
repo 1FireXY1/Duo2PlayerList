@@ -141,7 +141,7 @@ export default {
                         If you already have a completion accepted on AREDL, let us know in our Discord server and we can add the corresponding record to our list.
                     </p>
                     <p>
-                        You must have a green cheat indicator visible during your completion as well as during the endscreen.
+                        If you are playing with any mods, players must have a green cheat indicator visible on the endscreen of their completions.
                     </p>
                     <p>
                         The recording must have a previous attempt and entire death animation shown before the completion, unless the completion is on the first attempt. If it is first attempt, please add footage from before pressing the play button.
